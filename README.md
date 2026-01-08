@@ -104,4 +104,32 @@ pom.xml                  # Maven configuration
 * Role-based access control
 * REST API integration
 
+---
+
+## 📸 Screenshots
+
+### Login & Authentication
+Secure login and registration with session-based authentication.
+![Login](screenshots/login.png)
+
+### Dashboard
+User dashboard providing access to core features and schedule matching options.
+![Dashboard](screenshots/dashboard.png)
+
+### Friend Management
+View friends, manage connections, and access friend-related features.
+![Friend List](screenshots/friendlist.png)
+
+### Real-Time Chat
+One-to-one messaging between connected friends.
+![Chat](screenshots/chat.png)
+
+### Schedule Management & Free-Time Matching
+Upload and manage personal schedules, view friends’ schedules, and identify common available time slots.
+![Schedule Matching](screenshots/schedule.png)
+
+### Additional Features
+Friend requests, confirmations, deletions, and advanced free-time search results.
+![Misc Features](screenshots/misc.png)
+
 
